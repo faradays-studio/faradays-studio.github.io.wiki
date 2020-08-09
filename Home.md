@@ -7,10 +7,10 @@ President Xi said, remain true to our original aspiration and keep
 I'm trying my best even through facing many difficulties. 
 斯是陋室，惟吾德馨。
 
-##  导航
+##  TOC 导航
 
 
-## 版权
+## Copyright 版权
 
     
 All codes licensed under GNU APGLv3.
