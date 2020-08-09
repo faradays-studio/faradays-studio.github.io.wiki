@@ -13,11 +13,11 @@ I'm trying my best even through facing many difficulties.
 ## Copyright 版权
 
     
-All codes licensed under GNU APGLv3.
+All codes licensed under GNU AGPLv3.
 All posts licensed under CC BY-NC-SA 4.0.
 You may send your request to imhhj@vip.qq.com and wait for your License Confirmation email.
 See [https://www.gnu.org/licenses/agpl-3.0.html](https://www.gnu.org/licenses/agpl-3.0.html) ,  [https://creativecommons.org/licenses/by-nc-sa/4.0/](https://creativecommons.org/licenses/by-nc-sa/4.0/) for the license details.
 
-个人代码均采用 APGLv3 协议发布，
+个人代码均采用 AGPLv3 协议发布，
 若非页面中另行标注，所有文章采用 CC BY-NC-SA 4.0 协议发布。
 查阅 [https://www.gnu.org/licenses/agpl-3.0.html](https://www.gnu.org/licenses/agpl-3.0.html) 、[https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh) 了解许可协议具体内容，以免侵权。
